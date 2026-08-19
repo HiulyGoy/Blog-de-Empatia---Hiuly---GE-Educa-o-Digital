@@ -1,0 +1,137 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E CORES (RESET E FONTES)
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* MUDANÇA AQUI: Agora o site usa a fonte 'Inter' nos textos, que é mais moderna */
+    font-family: 'Inter', sans-serif; 
+    color: #4a3b32;
+    background-color: #fcf6f4;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   TOPO DO SITE (HEADER)
+   ========================================================================== */
+
+header {
+    background-color: #e8c5be;
+    color: #5c3a35;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    /* MUDANÇA AQUI: O título principal agora usa a fonte elegante 'Playfair Display' */
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ==========================================================================
+   CONTEÚDO CENTRAL (CORPO DA PÁGINA)
+   ========================================================================== */
+
+.conteudo-principal {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.bloco-texto {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.bloco-texto h2 {
+    /* MUDANÇA AQUI: O subtítulo também ganhou a fonte elegante 'Playfair Display' */
+    font-family: 'Playfair Display', serif;
+    color: #b57c72;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+.bloco-texto p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* ==========================================================================
+   LISTA DE COMPORTAMENTOS (PILARESS)
+   ========================================================================== */
+
+.lista-pilares {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.lista-pilares li {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #e8c5be;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.lista-pilares strong {
+    color: #b57c72;
+    font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   BLOCO DA IMAGEM E DO LINK (BOTÃO)
+   ========================================================================== */
+
+.bloco-midia {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.bloco-midia img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.botao-link {
+    display: inline-block;
+    background-color: #b57c72;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.botao-link:hover {
+    background-color: #986259;
+}
+
+/* ==========================================================================
+   RODAPÉ (FOOTER)
+   ========================================================================== */
+
+footer {
+    background-color: #5c3a35;
+    color: #fcf6f4;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 50px;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
